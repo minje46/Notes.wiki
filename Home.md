@@ -65,8 +65,9 @@ int main(void)
 }
 ```
 - The results are ```10, 20``` and ```20 and 10```.
-- When we use pointer, we can access memory space directly where pointer has reference of variable.
-<br>(포인터를 이용하면, 포인터가 가리키고 있는 메모리 공간에 직접 접근이 가능하다.)</br>
+- When we use pointer, we can access memory space directly where pointer has reference of variable. But using pointer,
+wrong memory access problem will be arised easily
+<br>(포인터를 이용하면, 포인터가 가리키고 있는 메모리 공간에 직접 접근이 가능하다. 그러나 포인터는 포인터 연산이 가능하기 때문에 잘못된 메모리 접근을 할 가능성이 높다는 단점이 존재한다.)</br>
 
 - Reference(&)
 ```
@@ -93,8 +94,8 @@ int main(void)
 }
 ```
 - The results are ```10, 20``` and ```20 and 10```.
-- When we use pointer, we can access memory space directly where pointer has reference of variable.
-<br>(포인터를 이용하면, 포인터가 가리키고 있는 메모리 공간에 직접 접근이 가능하다.)</br>
+- When we use refernce, we can access memory space directly with different name of existed variable(memory space). But the problem of using call by reference is that it is hard to distinguish between call by value and call by variable on code.
+<br>(레퍼런스를 사용하면 main 함수에서 지정했던 memory space에 다른 이름을 설정하여 접근하는 것이기에 pointer와 유사하게 memory space에 직접적인 접근을 할 수 있고 pointer 연산은 불가능하기에 기존 pointer의 단점을 해결할 수 있다.<br>그러나 call by reference를 사용하면 코드상에서는 call by value와 형태가 동일하여 구분하기 힘들다는 단점이 존재한다.)</br>
 
 
 
