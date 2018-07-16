@@ -37,7 +37,65 @@ int main(void)
 <br>(그러나, C++ 에서는 reference(단순히 메모리의 주소값을 저장하는것이 아닌)라는 개념을 도입하면서, 하나의 메모리 공간에 여러개의 이름을 부여할 수 있도록 했다. )</br>
 
 - Difference between variable and reference is making progress.
-<br>Variable makes name of new memory space though, refrence makes nickname of existed memory space.
+<br>Variable makes name of new memory space though, refrence makes nickname of existed memory space. </br>
+
+2. call by reference
+- Pointer(*)
+```
+#include<iostram>
+
+void swap(int *a, int *b)
+{
+   int temp = *a;
+   int *a = *b;
+   int *b = temp;
+}
+
+int main(void)
+{
+   int num1 = 10;
+   int num2 = 20;
+
+   std::cout << num1 << std::endl;
+   std::cout << num2 << std::endl;
+
+   swap(num1, num2);
+   std::cout << num1 << std::endl;
+   std::cout << num2 << std::endl;
+}
+```
+- The results are ```10, 20``` and ```20 and 10```.
+- When we use pointer, we can access memory space directly where pointer has reference of variable.
+<br>(포인터를 이용하면, 포인터가 가리키고 있는 메모리 공간에 직접 접근이 가능하다.)</br>
+
+- Reference(&)
+```
+#include<iostram>
+
+void swap(int &a, int &b)
+{
+   int temp = a;
+   int a = b;
+   int b = temp;
+}
+
+int main(void)
+{
+   int num1 = 10;
+   int num2 = 20;
+
+   std::cout << num1 << std::endl;
+   std::cout << num2 << std::endl;
+
+   swap(num1, num2);
+   std::cout << num1 << std::endl;
+   std::cout << num2 << std::endl;
+}
+```
+- The results are ```10, 20``` and ```20 and 10```.
+- When we use pointer, we can access memory space directly where pointer has reference of variable.
+<br>(포인터를 이용하면, 포인터가 가리키고 있는 메모리 공간에 직접 접근이 가능하다.)</br>
+
 
 
 <br></br><br></br><br></br>
