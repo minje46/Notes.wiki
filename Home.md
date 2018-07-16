@@ -1,6 +1,6 @@
 ### C++ notions
-<u></u>
-1. reference
+***
+#  1. reference
 - reference defines nickname of existed value's name.
 <br>(Reference는 변수의 별명을 정의해주는 개념으로, 레퍼런스와 변수는 생성되는 방법에 있어서만 차이를 보일 뿐, 일단 만들어지고 나면 완전히 같은 것으로 볼 수 있다.)
 
@@ -39,7 +39,8 @@ int main(void)
 - Difference between variable and reference is making progress.
 <br>Variable makes name of new memory space though, refrence makes nickname of existed memory space. </br>
 
-2. call by reference
+***
+# 2. call by reference
 - Pointer(*)
 ```
 #include<iostram>
