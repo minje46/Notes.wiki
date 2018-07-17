@@ -104,3 +104,7 @@ int main(void)
 using call by reference, all of data can be accessed directly.
 <br>(레퍼런스를 사용하면 기존에 설정한 memory space에 직접 접근하는 것이기 때문에, 별도로 data를 복사하지 않고 직접 접근이 가능하다는 장점이 존재한다.)</br>**
 <br></br><br></br><br></br>
+Instance화 = 객체화 = Class를 이용한 객체 생성.
+header file (.h)에 class 를 정의.
+cpp file(.cpp)에 header file 에서 정의한 class의 method 외부정의.
+main.cpp file 에서 필요한 class의 header file을 참조(선언)하여 필요에 맞게 사용.
