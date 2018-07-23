@@ -57,7 +57,7 @@ int main()
 6. **Encapsulation** means classify related data and functions altogether.
 <br>(캡슐화는 근래에 상속보다 더 중시되는 개념으로, Y2K 문제를 통해 드러난 전역번수 사용의 위험성과 변경의 high cost가 든다는 이유가 캡슐화의 유용성과 중요성을 대두시켰다.)
 
-7. **friend** makes private's member access from outside of class. Rarely friend is used thesedays.
+7. **friend** makes private's member access from outside of class. But friend is rarely used thesedays.
 <br>(friend 선언을 통해 private으로 선언된 멤버 변수의 접근을 허용할 수 있다. frined선언은 객체지향에서 중요시하는 "Information hiding에 위배되는 결과를 초래하기 때문에 주로 사용되지 않는다.)
 
 - Example 2)
