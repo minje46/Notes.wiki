@@ -20,19 +20,41 @@
 동적할당의 메모리공간은 heap 영역에 저장되어 메모리 공간을 효율적으로 활용할 수 있다.
 그러나, 생성자 내부의 동적할당한 메모리 공간을 해제해주지 않으면 메모리 누수(유출)현상이 발생하게 되고 
 이를 위해, 공간을 해제해주는 소멸자가 필요하게 된다.)
+
 - Example 1)
 ```
-int main(void)
+class Person
 {
-   int val = 1;
+   char *name;
+   int age;
 
-   int *pVal = &val;   // val 변수의 주소값을 얻기 위해 & 연산자 사용.
-   int &rVal = val;   // Reference 선언을 하기 위해 & 연산자 사용.
+public:
+   Person(char *name, int age);
+   ~Person();
+};
+
+Person::Person(char *_name, int _age)
+{
+   strcpy(name, _name);
+   age = _age;
+}
+
+Person::~Person()
+{
+   delete []name;
+}
+
+int main()
+{
+   Person("KWAK", 25);
+   return 0;
 }
 ```
 
 5. If all of data are defined with public type, it is easy to access from anywhere though, It also has high possibilities of error because compiler can't distinguish whether public data is error or not. That's why **information hiding** needs.
 <br>(public type의 data는 모든곳에서 접근 및 이용이 가능하지만, 이 때문에 컴퓨터가 오류없는 코드로 인식하고 이는 추후에 에러를 고치는데 매우 큰 어려움을 가질 수 있는 요소가 된다. 이때문에 private, protected처럼 data의 접근 제한을 두게된다.)
 
+6. Encapsulation means classify related data and functions altogether.
+<br>(캡슐화는 근래에 상속보다 더 중시되는 개념으로, Y2K 문제를 통해 드러난 전역번수 사용의 위험성과 변경의 high cost가 든다는 이유가 캡슐화의 유용성과 중요성을 대두시켰다.)
 <br></br><br></br><br></br>
 
