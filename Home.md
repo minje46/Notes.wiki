@@ -9,7 +9,7 @@
 <br>(header file (.h)에 class 를 정의.
 <br>cpp file(.cpp)에 header file 에서 정의한 class의 method 외부정의.
 <br>main.cpp file 에서 필요한 class의 header file을 참조(선언)하여 필요에 맞게 사용.)
-3. The only difference between struct and class is default type. The default type of class is ###private otherwise struct is public.
+3. The only difference between struct and class is default type. The default type of class is **private** otherwise struct is **public.**
 <br>(class와 struct의 유일한 차이점은 default로 멤버의 변수를 class는 private, struct는 public으로 갖는다.)
 - Example 1)
 ```
