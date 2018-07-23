@@ -3,14 +3,23 @@
 #  Class
 1. Making user's own data type with data and function is class. And Making object based on class means instance. 
 <br>(Data와 function을 사용자 정의 자료형으로 정의하는 것을 Class化 라고 하며, Class를 이용한 객체 생성을 객체化, Instance化라고 한다.) 
+
 2. Universally, class is defined on header file(.h)
 <br>- External defining of class which was defined on header file it on cpp file(.cpp)
 <br>- Reference header file which user needs on main.cpp file
 <br>(header file (.h)에 class 를 정의.
 <br>cpp file(.cpp)에 header file 에서 정의한 class의 method 외부정의.
 <br>main.cpp file 에서 필요한 class의 header file을 참조(선언)하여 필요에 맞게 사용.)
+
 3. The only difference between struct and class is default type. The default type of class is **private** otherwise struct is **public.**
 <br>(class와 struct의 유일한 차이점은 default로 멤버의 변수를 class는 private, struct는 public으로 갖는다.)
+
+4. If constructor uses dynamic allocation in class, it will be allocated in heap memory. Otherwise, other class members will be allocated in stack memory.
+<br>It is going to increase the utility of memory space. But the important thing is destructor should be used after finishing usage of dynamic memory for avoiding memory leaking.
+<br>(class내부의 생성자를 통해 동적할당을 받을 경우, class를 통해 생성되는 객체의 memory는 stack영역에 할당되는 반면, 
+동적할당의 메모리공간은 heap 영역에 저장되어 메모리 공간을 효율적으로 활용할 수 있다.
+그러나, 생성자 내부의 동적할당한 메모리 공간을 해제해주지 않으면 메모리 누수(유출)현상이 발생하게 되고 
+이를 위해, 공간을 해제해주는 소멸자가 필요하게 된다.)
 - Example 1)
 ```
 int main(void)
@@ -23,7 +32,3 @@ int main(void)
 ```
 <br></br><br></br><br></br>
 
-class내부의 생성자를 통해 동적할당을 받을 경우, class를 통해 생성되는 객체의 memory는 stack영역에 할당되는 반면, 
-동적할당의 메모리공간은 heap 영역에 저장되어 메모리 공간을 효율적으로 활용할 수 있다.
-그러나, 생성자 내부의 동적할당한 메모리 공간을 해제해주지 않으면 메모리 누수(유출)현상이 발생하게 되고 
-이를 위해, 공간을 해제해주는 소멸자가 필요하게 된다.
