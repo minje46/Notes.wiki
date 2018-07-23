@@ -1,9 +1,9 @@
 ### C++ notions
 ***
-#  1. Class
-- Making user's own data type with data and function is class. And Making object based on class means instance. 
+#  Class
+1. Making user's own data type with data and function is class. And Making object based on class means instance. 
 <br>(Data와 function을 사용자 정의 자료형으로 정의하는 것을 Class化 라고 하며, Class를 이용한 객체 생성을 객체化, Instance化라고 한다.) 
-- Universally, class is defined on header file(.h)
+2. Universally, class is defined on header file(.h)
 <br>- External defining of class which was defined on header file it on cpp file(.cpp)
 <br>- Reference header file which user needs on main.cpp file
 <br>(header file (.h)에 class 를 정의.
