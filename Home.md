@@ -56,5 +56,32 @@ int main()
 
 6. **Encapsulation** means classify related data and functions altogether.
 <br>(캡슐화는 근래에 상속보다 더 중시되는 개념으로, Y2K 문제를 통해 드러난 전역번수 사용의 위험성과 변경의 high cost가 든다는 이유가 캡슐화의 유용성과 중요성을 대두시켰다.)
-<br></br><br></br><br></br>
 
+7. **friend** makes private's member access from outside of class.
+<br>(friend 선언을 통해 private으로 선언된 멤버 변수의 접근을 허용할 수 있다.)
+
+- Example 2)
+```
+class Person
+{
+   char *name;
+   int age;
+
+   **friend** void setAge(Person &p, int age);
+};
+
+void setAge(Person &p, int age)
+{
+   p.age = age;
+}
+
+int main()
+{
+   Person p;
+   setAge(p, 20);
+   return 0;
+}
+
+```
+
+<br></br><br></br><br></br>
