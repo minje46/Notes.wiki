@@ -3,13 +3,12 @@
 #  1. Class
 - Making user's own data type with data and function is class. And Making object based on class means instance. 
 <br>(Data와 function을 사용자 정의 자료형으로 정의하는 것을 Class化 라고 하며, Class를 이용한 객체 생성을 객체化, Instance化라고 한다.) 
-<br>
 - Universally, class is defined on header file(.h)
 <br>- External defining of class which was defined on header file it on cpp file(.cpp)
 <br>- Reference header file which user needs on main.cpp file
 <br>(header file (.h)에 class 를 정의.
-cpp file(.cpp)에 header file 에서 정의한 class의 method 외부정의.
-main.cpp file 에서 필요한 class의 header file을 참조(선언)하여 필요에 맞게 사용.)
+<br>cpp file(.cpp)에 header file 에서 정의한 class의 method 외부정의.
+<br>main.cpp file 에서 필요한 class의 header file을 참조(선언)하여 필요에 맞게 사용.)
 
 - Example 1)
 ```
