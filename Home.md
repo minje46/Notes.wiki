@@ -54,7 +54,7 @@ int main()
 5. If all of data are defined with public type, it is easy to access from anywhere though, It also has high possibilities of error because compiler can't distinguish whether public data is error or not. That's why **information hiding** needs.
 <br>(public type의 data는 모든곳에서 접근 및 이용이 가능하지만, 이 때문에 컴퓨터가 오류없는 코드로 인식하고 이는 추후에 에러를 고치는데 매우 큰 어려움을 가질 수 있는 요소가 된다. 이때문에 private, protected처럼 data의 접근 제한을 두게된다.)
 
-6. Encapsulation means classify related data and functions altogether.
+6. **Encapsulation** means classify related data and functions altogether.
 <br>(캡슐화는 근래에 상속보다 더 중시되는 개념으로, Y2K 문제를 통해 드러난 전역번수 사용의 위험성과 변경의 high cost가 든다는 이유가 캡슐화의 유용성과 중요성을 대두시켰다.)
 <br></br><br></br><br></br>
 
