@@ -30,6 +30,16 @@
 <br>(동기 직렬 통신은 data 전송을 할때, 동기 클록을 사용하기 때문에 data 송수신과는 별도의 클록 신호선이 필요하다. 이를 통해 통신의 오류는 줄일 수 있으나, 회로가 복잡해지는 단점이 존재한다.)
 
 * Asynchronize serial communication - In ASYNC serial communication, it only consists of communication line and control line without any clock lines so it has simple structure compared to others. But it causes possibilites of data error and it should include extra data for distinguishing other data. With this reason, it makes speed slow.
-<br>(비동기 직렬 통신은 data를 주고받는 통신선과 control선으로만 구성되어 있으며, 별도의 클록선을 배정하지 않아 간단한 회선을 구축이 가능하다. 그러나 통신 회선을 통해서 data 이동 중 data 손실의 위험과 data를 구분하기 위한 처음과 끝에 각종 통신 제어관련 정보를 함께 실어 보내야 한다는 단점이 존재한다. 이 때문에 속도 또한 느리다.)
+<br>(비동기 직렬 통신은 data를 주고받는 통신선과 control선으로만 구성되어 있으며, 별도의 클록선을 배정하지 않아 간단한 회선을 구축이 가능하다. 그러나 통신 회선을 통해서 data 이동 중 data 손실의 위험과 data를 구분하기 위한 처음과 끝에 각종 통신 제어관련 정보를 함께 실어 보내야 한다는 단점이 존재한다. 이 때문에 속도 또한 느리다.) 
+
+##  4. CAN & LIN protocol
+* CAN - Controller Area Network is standard protocol between micro controller or devices each other without host computer.
+<br>(Controller Area Network는 차량 내에서 host 컴퓨터 없이 마이크로 콘트롤러 or 장치들이 서로 통신하기 위해 설계된 표준 통신 규격이다.)
+
+* LIN - Local Interconnect Network is used for sending data between ECU and actuators. It has simple structure and slow speed though, it is regulated as standard protocol so it is possible to be used in many types such as systems and units.
+<br>(Local Interconnect Network는 주로 ECU와 능동센서 및 능동 Actuator간의 data 전송에 사용되며, 간단한 구조와 느린 속도를 가진것이 특징이다. 또한, LIN은 신호형태 및 protocol이 표준화되어 있어 다수의 시스템 생산 및 부품에서 공용할 수 있다는 장점이 있다. )
+
+* ECU - Electronic Control Unit is able to control car engine, ABS and so on by computer. 
+<br>(Electronic Control Unit은 자동차의 엔진, 자동변속기, ABS등의 상태를 컴퓨터로 제어하는 전자 제어 장치를 뜻한다.)
 
 <br></br><br></br><br></br>
