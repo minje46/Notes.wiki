@@ -17,5 +17,5 @@
 <br>Data type이 signed char type일 경우, MSB는 부호를 나타내고 이를 통해 양수, 음수를 구분할 수 있다.)
 > MSB has different data value depends on data type.
 
-<br> ** LSB & MSB are used as Serial communication to send and get bit of data orderly.**
+<br> **LSB & MSB are used as Serial communication to send and get bit of data orderly.**
 <br></br><br></br><br></br>
