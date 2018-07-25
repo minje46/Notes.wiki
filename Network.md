@@ -12,9 +12,9 @@
 > There is no difference between signed char type and unsigned char type.
 
 * MSB(Most Significant Bit) - If data type is unsigned char type, MSB has **the highest position bit.** 
-If data type is signed char type, MSB has **sign data** such as '+' or '-'.
+<br>If data type is signed char type, MSB has **sign data** such as '+' or '-'.
 <br>(Data type이 unsigned char type일 경우, MSB는 가장 최상위 bit를 뜻한다. 
-Data type이 signed char type일 경우, MSB는 부호를 나타내고 이를 통해 양수, 음수를 구분할 수 있다.)
+<br>Data type이 signed char type일 경우, MSB는 부호를 나타내고 이를 통해 양수, 음수를 구분할 수 있다.)
 > MSB has different data value depends on data type.
 
 <br></br><br></br><br></br>
