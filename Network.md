@@ -17,5 +17,19 @@
 <br>Data type이 signed char type일 경우, MSB는 부호를 나타내고 이를 통해 양수, 음수를 구분할 수 있다.)
 > MSB has different data value depends on data type.
 
-<br> **LSB & MSB are used as Serial communication to send and get bit of data orderly.**
+**LSB & MSB are used as Serial communication to send and get bit of data orderly.**
+
+##  3. Serial & Parallel communication (직렬 통신)
+* Parallel communication - Parallel communication has bunch of lines to communicate each other so it is possible to send and get far more data per time though, it has high cost.
+<br>(병렬 통신은 여러개의 신호선을 이용하여 통신을 하고, 많은 선을 병렬적으로 사용하여 단위 시간당 전송되는 데이터 bit의 양은 많지만, 선의 수가 많은 점 때문에 통신 비용이 크다.)
+
+* Serial communication - Serial communication usually has one line to communicate each other so it takes time to send and get data equally though, it needs only a few lines. 
+<br>(직렬 통신은 주로 하나의 신호선을 이용하여 data를 주고받는 통신으로, data 전송은 일정한 시간 간격으로 전송을 하게 된다. 이 때문에 전송에는 많은 시간이 소요되지만 적은 수의 신호선을 이용한다는 장점이 존재한다.)
+
+* Synchronize serial communication - In synchronize serial communication, it uses sync clock during communicating data each other. So it decrease error during exchanging data though, it causes line complications.
+<br>(동기 직렬 통신은 data 전송을 할때, 동기 클록을 사용하기 때문에 data 송수신과는 별도의 클록 신호선이 필요하다. 이를 통해 통신의 오류는 줄일 수 있으나, 회로가 복잡해지는 단점이 존재한다.)
+
+* Asynchronize serial communication - In ASYNC serial communication, it only consists of communication line and control line without any clock lines so it has simple structure compared to others. But it causes possibilites of data error and it should include extra data for distinguishing other data. With this reason, it makes speed slow.
+<br>(비동기 직렬 통신은 data를 주고받는 통신선과 control선으로만 구성되어 있으며, 별도의 클록선을 배정하지 않아 간단한 회선을 구축이 가능하다. 그러나 통신 회선을 통해서 data 이동 중 data 손실의 위험과 data를 구분하기 위한 처음과 끝에 각종 통신 제어관련 정보를 함께 실어 보내야 한다는 단점이 존재한다. 이 때문에 속도 또한 느리다.)
+
 <br></br><br></br><br></br>
