@@ -10,6 +10,9 @@
 * Endian - Endian is **arranging method of sequence data** in 1-dimension space such as computer memory. If the big data will be located at first, it is called Big-endian. And if the small data will be located at first, it is called Little-endian.
 <br>(Endian은 computer memory와 같은 1차원의 공간에 여러개의 연속된 대상을 배열하는 방법을 뜻하며, byte를 배열하는 방법(byte order) 또한 Endian이라 할 수 있다. 큰 단위가 앞에 나오는 경우를 Big-endian, 작은 단위가 앞에 나오면 Littel-endian으로 구분할 수 있다.)
 
+* Bitmask - Bitmask is constant which is specific array of bits of variables or operation. It is usually used as standard of calling method.
+<br>(Bitmask란, 변수 혹은 수식에서 원하는 열의 bit만 변경하기 위한 상수를 뜻하며, 주로 특정 함수호출시 약속된 규칙을 넘기기 위해 사용된다.)
+
 ##  2. LSB & MSB
 * LSB(Least Significant Bit) - It is **the smallest value of bit** and it is located the least position of data. It is used for checksum, hash function and so on that is because if LSB will be change, the whole of data might be changed.
 <br>(LSB는 가장 작은 값의 bit로 data의 가장 낮은 위치의 bit를 뜻한다. LSB의 값을 통해서 data가 홀,짝수를 구분할 수 있으며 LSB값이 변경되면 전체 data가 변경되기 때문에 checksum, hash 함수 등에 사용된다.)
