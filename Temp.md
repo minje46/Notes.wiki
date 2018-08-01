@@ -16,7 +16,22 @@ There are **.py** which is text file of python source code / **.pyc** which is c
 Dynamic language is doing high language during runtime when compiler is working.
 <br>(동적 프로그래밍 언어는 다른 언어에서 컴파일 과정 중 수행하는 특정 일들을 실행 도중에 수행하는 고급 언어를 의미한다. Code를 추가하거나 type system 변경등이 예시가 될 수 있다.
 
-## 5. Compiler & Interpreter
+## 5. Assebler & Compiler & Interpreter
+* Machine language is computer language consists of 0and 1 when **CPU deals with instructions.**
+<br>(기계어는 컴퓨터의 CPU가 명령을 처리할 때 사용하는 언어로 0과1로 이루어져 있다.)
+
+* Assembly language is easier language to understand **by changing machine language to meaningful words.**
+<br>(어셈블리어는 기계어에서 숫자를 의미 있는 단어로 바꾸어 사람들이 이해하기 쉽게 만든 언어이다.)
+
+* Assembler is translating program from assebly language to machine language.
+<br>(어셈블러는 어셈블리어를 기계어로 번역하는 프로그램을 말한다.)
+
+* High level of lanugage is able to return the result of people's instruction such as Java, Python.
+<br>(고급언어는 사람들이 이해하기 편하도록 만들어져 사람의 명령어를 결과로 리턴할 수 있는 Java, Python과 같은 언어를 말한다.)
+
+* Compiler is translating program from high level of language to machine language.
+<br>(Compiler는 C언어와 같은 고급언어로 작성된 명령어를 기계어로 번역하는 프로그램을 말한다.)
+
 
 <br>(
 Interpreter는 programming language의 source code를 바로 실행하는 computer program 또는 환경을 말하며, source code를 machine language로 번역하는 compiler와는 대비된다.
