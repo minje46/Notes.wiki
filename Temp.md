@@ -23,15 +23,16 @@ Dynamic language is doing high language during runtime when compiler is working.
 * Assembly language is easier language to understand **by changing machine language to meaningful words.**
 <br>(어셈블리어는 기계어에서 숫자를 의미 있는 단어로 바꾸어 사람들이 이해하기 쉽게 만든 언어이다.)
 
-* Assembler is translating program from assebly language to machine language.
+* Assembler is translating program **from assebly language to machine language.**
 <br>(어셈블러는 어셈블리어를 기계어로 번역하는 프로그램을 말한다.)
 
-* High level of lanugage is able to return the result of people's instruction such as Java, Python.
+* High level of lanugage is **able to return the result of people's instruction** such as Java, Python.
 <br>(고급언어는 사람들이 이해하기 편하도록 만들어져 사람의 명령어를 결과로 리턴할 수 있는 Java, Python과 같은 언어를 말한다.)
 
-* Compiler is translating program from high level of language to machine language.
+* Compiler is translating program **from high level of language to machine language.**
 <br>(Compiler는 C언어와 같은 고급언어로 작성된 명령어를 기계어로 번역하는 프로그램을 말한다.)
-
++ Additionally, C, C++ has each compiler depends on CPU or OS which has different machine language individually though, Compiler of Java translates to not machine language but byte code so it will be worked on JVM. That is why Java doesn't need each compiler with slow speed.
+<br>(추가적으로, C와 C++의 compiler는 CPU나 OS의 종류에 따라 각자 가지고 있는 기계어가 다르기에 별도의 compiler가 필요한 반면, Java의 경우compiler가 기계어가 아닌 byte code로 변환을 시키고 byte code를 JVM(Java Virtual Machine)에서 실행이 되는 차이가 존재한다. 이 때문에 Java는 별도의 compiler는 필요로 하지 않지만 속도가 느리다는 특징이 있다.) 
 
 <br>(
 Interpreter는 programming language의 source code를 바로 실행하는 computer program 또는 환경을 말하며, source code를 machine language로 번역하는 compiler와는 대비된다.
