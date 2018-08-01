@@ -30,7 +30,7 @@ def introduce():
 
 ## 5. Package
 * Package is **structing directory with modules.**
-<br>(Package는 module을 directory형식으로 구조화 한 것을 말하며, 각 directory 내부에는 _init_.py 파일이 반드시 존재해야 한다.)
+<br>(Package는 module을 directory형식으로 구조화 한 것을 말하며, 각 directory 내부에는 ```_init_.py``` 파일이 반드시 존재해야 한다.)
 
 * When importing ```import package```, all modules of packages are imported though, all modules of low level's packages are not imported so it should be imported directly when it is needed like ```package.module```.
 
