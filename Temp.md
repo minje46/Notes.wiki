@@ -22,7 +22,7 @@ While it is compiling data type is decided, the speed is **fast** and data type 
 <br>(정적 언어는 int, char와 같은 자료형을 compile시에 결정하는 것을 말하며, 자료형이 정확하지 않으면 compile error가 발생한다.
 Compile 할 때, 자료형 정보를 결정하기 때문에 속도가 빠르고 자료형 에러를 쉽게 발견할 수 있다.)
 
-* Dynamic language decides data type during run time so it is possible to decide data type till run time. 
+* Dynamic language **decides data type during run time** so it is possible to decide data type till run time. 
 Although interpreter language is easy to learn, it also happens lots of error so it should be considered exceptions of error before.
 <br>(동적 언어는 int, char와 같은 자료형을 compile이 아닌 실행 시에 결정하는 것을 말하며, 실행 까지 자료형에 대한 결정을 미룰 수 있기 때문에 선택의 여지가 존재한다.
 Interpreter 언어는 배우기는 쉽지만, 에러 발생의 경우가 많이 존재하여 예외 처리에 신경을 많이 써야 한다.)
