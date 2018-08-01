@@ -10,8 +10,15 @@ Virturalenv **provieds the develpoing environment for each python project** for 
 
 ## 3. File type
 There are **.py** which is text file of python source code / **.pyc** which is compiled bytecode file / **.pyo** which is optimized compiled bytecode in Python.
-<br>(Python의 file type으로 python source가 들어있는 text file의 .py / compiled bytecode file의 .pyc (.py file이 다른 곳에서 import될 경우 생성된다.) / optimized compiled bytecode file의 .pyo (flag를 주어 실행할 경우 생성된다.) 등이 있다.
+<br>(Python의 file type으로 python source가 들어있는 text file의 .py / compiled bytecode file의 .pyc (.py file이 다른 곳에서 import될 경우 생성된다.) / optimized compiled bytecode file의 .pyo (flag를 주어 실행할 경우 생성된다.) 등이 있다.)
 
+## 4. Dynamic language
+Dynamic language is doing high language during runtime when compiler is working.
+<br>(동적 프로그래밍 언어는 다른 언어에서 컴파일 과정 중 수행하는 특정 일들을 실행 도중에 수행하는 고급 언어를 의미한다. Code를 추가하거나 type system 변경등이 예시가 될 수 있다.
 
+## 5. Compiler & Interpreter
+
+<br>(
+Interpreter는 programming language의 source code를 바로 실행하는 computer program 또는 환경을 말하며, source code를 machine language로 번역하는 compiler와는 대비된다.
 
 <br></br><br></br><br></br>
