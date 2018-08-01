@@ -35,6 +35,6 @@ Dynamic language is doing high language during runtime when compiler is working.
 <br>(추가적으로, C와 C++의 compiler는 CPU나 OS의 종류에 따라 각자 가지고 있는 기계어가 다르기에 별도의 compiler가 필요한 반면, Java의 경우compiler가 기계어가 아닌 byte code로 변환을 시키고 byte code를 JVM(Java Virtual Machine)에서 실행이 되는 차이가 존재한다. 이 때문에 Java는 별도의 compiler는 필요로 하지 않지만 속도가 느리다는 특징이 있다.) 
 
 * Interpreter **can translate instructions** of high level language **directly** without through compiler.
-<br>(Interpreter는 programming language의 source code를 compile과정 없이 바로 실행하는 program 또는 환경을 말하며, 고급언어를 즉시 실행시킬 수 있다는 장점이 있다.)
+<br>(Interpreter는 programming language의 source code를 compile과정(모든것을 기계어로 미리 변환하는 것) 없이 바로 한줄 한줄 실행하는 program 또는 환경을 말하며, 고급언어를 즉시 실행시킬 수 있다는 장점이 있다.)
 
 <br></br><br></br><br></br>
