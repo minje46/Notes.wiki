@@ -12,6 +12,22 @@ Virturalenv **provieds the develpoing environment for each python project** for 
 There are **.py** which is text file of python source code / **.pyc** which is compiled bytecode file / **.pyo** which is optimized compiled bytecode in Python.
 <br>(Python의 file type으로 python source가 들어있는 text file의 .py / compiled bytecode file의 .pyc (.py file이 다른 곳에서 import될 경우 생성된다.) / optimized compiled bytecode file의 .pyo (flag를 주어 실행할 경우 생성된다.) 등이 있다.)
 
+## 4. Module
+Module stores global variables and methods on python for saving all of data on text file.
+<br>(Module은 Python에서 작성된 프로그램을 보존하기 위해 text file로 저장하는 방법으로 전역변수, 함수 등을 저장하고 있는 file이라 볼 수 있다.)
+
+ex1) First.py
+```
+name = "kwak"
+
+def introduce():
+   print(name);
+```
+
+* When importing this way ```import module```, it should be used ```module.method``` like ```import First``` and ```First.introduce()```. 
+
+* When importing this way ```from module import *``` or ```from module import method```, it is possible to use every thing except _method(It is treated as private on Python even though there is no private concept in.) without using module name. like ```from First import *``` and ```introduce()```.
+
 
 <br></br><br></br><br></br>
 ### Basic programing theories.
