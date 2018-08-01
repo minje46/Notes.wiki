@@ -15,12 +15,17 @@ There are **.py** which is text file of python source code / **.pyc** which is c
 
 <br></br><br></br><br></br>
 ### Basic programing theories.
-## 1. Dynamic & Static Languages
-* Dynamic language is doing high language during runtime when compiler is working.
-<br>(동적 프로그래밍 언어는 다른 언어에서 컴파일 과정 중 수행하는 특정 일들을 실행 도중에 수행하는 고급 언어를 의미한다. Code를 추가하거나 type system 변경등이 예시가 될 수 있다.
+***
+## 1.Static & Dynamic Languages
+* Static language **decides type** such as int and char **during compile** and if type is uncorrect, it will be compile error.
+While it is compiling data type is decided, the speed is **fast** and data type error is found easily. 
+<br>(정적 언어는 int, char와 같은 자료형을 compile시에 결정하는 것을 말하며, 자료형이 정확하지 않으면 compile error가 발생한다.
+Compile 할 때, 자료형 정보를 결정하기 때문에 속도가 빠르고 자료형 에러를 쉽게 발견할 수 있다.)
 
-* Machine language is computer language consists of 0and 1 when **CPU deals with instructions.**
-<br>(정적 언어)
+* Dynamic language decides data type during run time so it is possible to decide data type till run time. 
+Although interpreter language is easy to learn, it also happens lots of error so it should be considered exceptions of error before.
+<br>(동적 언어는 int, char와 같은 자료형을 compile이 아닌 실행 시에 결정하는 것을 말하며, 실행 까지 자료형에 대한 결정을 미룰 수 있기 때문에 선택의 여지가 존재한다.
+Interpreter 언어는 배우기는 쉽지만, 에러 발생의 경우가 많이 존재하여 예외 처리에 신경을 많이 써야 한다.)
 
 ## 2. Machine & Assembly & High level Languages.
 * Machine language is computer language consists of 0and 1 when **CPU deals with instructions.**
