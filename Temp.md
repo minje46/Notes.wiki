@@ -12,28 +12,6 @@
 * There are **.py** which is text file of python source code / **.pyc** which is compiled bytecode file / **.pyo** which is optimized compiled bytecode in Python.
 <br>(Python의 file type으로 python source가 들어있는 text file의 .py / compiled bytecode file의 .pyc (.py file이 다른 곳에서 import될 경우 생성된다.) / optimized compiled bytecode file의 .pyo (flag를 주어 실행할 경우 생성된다.) 등이 있다.)
 
-## 4. Module
-* Module **stores global variables and methods** on python for saving all of data on text file.
-<br>(Module은 Python에서 작성된 프로그램을 보존하기 위해 text file로 저장하는 방법으로 전역변수, 함수 등을 저장하고 있는 file이라 볼 수 있다.)
-
-ex1) First.py
-```
-name = "kwak"
-
-def introduce():
-   print(name);
-```
-
-* When importing this way ```import module```, it should be used ```module.method``` like ```import First``` and ```First.introduce()```. 
-
-* When importing this way ```from module import *``` or ```from module import method```, it is possible to use every thing except _method(It is treated as private on Python even though there is no private concept in.) without using module name. like ```from First import *``` and ```introduce()```.
-
-## 5. Package
-* Package is **structing directory with modules.**
-<br>(Package는 module을 directory형식으로 구조화 한 것을 말하며, 각 directory 내부에는 ```_init_.py``` 파일이 반드시 존재해야 한다.)
-
-* When importing ```import package```, all modules of packages are imported though, all modules of low level's packages are not imported so it should be imported directly when it is needed like ```package.module```.
-
 <br></br><br></br><br></br>
 
 ### Python notions
@@ -58,6 +36,31 @@ def color(self, value):
 
 * When **@property** is used, it is possible **to access field of object.**
 <br>(@property를 사용하면, ```.color = "red"``` 를 통해 객체의 속성 값에 접근하듯이 protected 변수에 접근할 수 있지만, 실제로는 method 호출을 통해 객체의 속성에 접근하는 것으로 캡슐화의 문제를 해결해준다.)
+
+## 2. Module
+* Module **stores global variables and methods** on python for saving all of data on text file.
+<br>(Module은 Python에서 작성된 프로그램을 보존하기 위해 text file로 저장하는 방법으로 전역변수, 함수 등을 저장하고 있는 file이라 볼 수 있다.)
+
+ex1) First.py
+```
+name = "kwak"
+
+def introduce():
+   print(name);
+```
+
+* When importing this way ```import module```, it should be used ```module.method``` like ```import First``` and ```First.introduce()```. 
+
+* When importing this way ```from module import *``` or ```from module import method```, it is possible to use every thing except _method(It is treated as private on Python even though there is no private concept in.) without using module name. like ```from First import *``` and ```introduce()```.
+
+## 3. Package
+* Package is **structing directory with modules.**
+<br>(Package는 module을 directory형식으로 구조화 한 것을 말하며, 각 directory 내부에는 ```_init_.py``` 파일이 반드시 존재해야 한다.)
+
+* When importing ```import package```, all modules of packages are imported though, all modules of low level's packages are not imported so it should be imported directly when it is needed like ```package.module```.
+
+
+
 <br></br><br></br><br></br>
 
 ### Basic programing theories.
