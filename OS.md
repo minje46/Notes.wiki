@@ -33,6 +33,7 @@ And there are two more sub layers in data link layer, one is MAC and another is 
 * Physical layer **represents electronic or physical things of system.**
 <br>(물리 계층은 시스템의 전기적, 물리적 표현을 나타낸다. ex)케이블의 연결 문제, 라우터 또는 스위치의 플러그 문제 등.)
 
+**``` All(Application) - People(Presentation) - Seem(Session) - To(Transport) - Need(Network) - Data(Data link) - Processing(Physical) ``` is the method of memorize easily.**
 
 ## 2. Environment variables(환경변수)
 * Environment variables are **dynamic values** that process could **effect to computer's working.** 
