@@ -1,8 +1,37 @@
 ### Basic OS theories
 ***
-## 1. OS layer
+## 1. OSI 7 layer
+* OSI(Open System Interconnection Reference Model) explains computer network protocol design and communication with layer developed by ISO.
+<br>(OSI 모형은 국제표준화기구(ISO)에서 개발한 모델로, 컴퓨터 네트워크 프로토콜 디자인과 통신을 계층으로 나누어 설명한 것이다.) 
 
-<br>(Data와 function을 사용자 정의 자료형으로 정의하는 것을 Class化 라고 하며, Class를 이용한 객체 생성을 객체化, Instance化라고 한다.) 
+>#### 7th layer - Application layer(응용계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+
+>#### 6th layer - Presentation layer(표현계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>()
+
+>#### 5th layer - Session layer(세션계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+
+>#### 4th layer - Transpor layer(전송계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+
+>#### 3rd layer - Network layer(네트워크 계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+
+>#### 2nd layer - Data link layer(데이터 링크계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+
+>#### 1st layer - Physical layer(물리계층)
+* Application layer **provides application** to users and interacts with users directly.
+<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+
 
 ## 2. Environment variables(환경변수)
 * Environment variables are **dynamic values** that process could **effect to computer's working.** 
