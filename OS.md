@@ -21,16 +21,17 @@
 <br>(전송계층은 최종 시스템 및 호스트 간의 데이터 전송 조율을 담당하며, 보낼 데이터의 용량과 속도, 목적지 등을 처리한다. ex)TCP.)
 
 >#### 3rd layer - Network layer(네트워크 계층)
-* .
-<br>(.)
+* Network layer **controls and set up routing and sending packets through routher** effectively.
+<br>(네트워크 계층에서는 라우터를 통한 라우팅을 비롯한 패킷 전달을 효율적으로 처리하도록 담당한다.)
 
->#### 2nd layer - Data link layer(데이터 링크계층)
-* .
-<br>(.)
+>#### 2nd layer - Data link layer(데이터 링크 계층)
+* Data link layer **provides data transportation between nodes** wihch are connected **directly** and **finds and modifies errors from physical layer.**
+And there are two more sub layers in data link layer, one is MAC and another is LLC.
+<br>(데이터 링크 계층은 직접 연결된 노드의 데이터 전송을 제공하며 물리 계층의 오류 수정을 처리한다. 이곳에는 MAC(매체 접근 제어)계층과 LLC(논리적 연결 제어)계층의 2개의 부계층이 추가적으로 존재한다. ex)switch가 2계층에서 작동된다.)
 
 >#### 1st layer - Physical layer(물리계층)
-* .
-<br>(.)
+* Physical layer **represents electronic or physical things of system.**
+<br>(물리 계층은 시스템의 전기적, 물리적 표현을 나타낸다. ex)케이블의 연결 문제, 라우터 또는 스위치의 플러그 문제 등.)
 
 
 ## 2. Environment variables(환경변수)
