@@ -35,6 +35,31 @@ def introduce():
 * When importing ```import package```, all modules of packages are imported though, all modules of low level's packages are not imported so it should be imported directly when it is needed like ```package.module```.
 
 <br></br><br></br><br></br>
+
+### Python notions
+***
+## 1. Access modifiers (접근 지정자)
+* There is no access modifiers in python though, **__ is treated as private**, **_ is treated as protected** for developers universally. 
+<br>(Python에는 접근지정자가 원래 존재하지 않지만, __ 은 private으로, _ 은 protected로 개발자들끼리 통상적으로 사용한다. ) 
+
+* **@property** is used to solve the class encapsulation problem in python because there is no access modifier and it **makes method as field** to use instead of get, set method which plays role of access to objects. 
+<br>(@property는 접근지정자가 없기 때문에 클래스의 캡슐화가 힘들다는 문제점을 해결하기 위해 사용하며, get, set 함수를 개별적으로 만들어주는 것보다 편한 방법으로 사용자가 method를 field처럼 사용하게 만들어준다. )
+
+ex 1)
+```
+@property
+def color(self):
+   return self._color
+
+@color.setter
+def color(self, value):
+   self._color = value
+```
+
+* When **@property** is used, it is possible **to access field of object.**
+<br>(@property를 사용하면, ```.color = "red"``` 를 통해 객체의 속성 값에 접근하듯이 protected 변수에 접근할 수 있지만, 실제로는 method 호출을 통해 객체의 속성에 접근하는 것으로 캡슐화의 문제를 해결해준다.)
+<br></br><br></br><br></br>
+
 ### Basic programing theories.
 ***
 ## 1.Static & Dynamic Languages
