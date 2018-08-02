@@ -9,28 +9,28 @@
 <br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
 
 >#### 6th layer - Presentation layer(표현계층)
-* Application layer **provides application** to users and interacts with users directly.
-<br>()
+* Simply to say, Presentation layer **represent data to application or network** such as encryption or decode. 
+<br>(표현계층은 응용계층의 데이터 표현에서 독립적인 부분을 나타내며, 일반적으로 응용프로그램 형식을 준비 또는 네트워크 형식으로 변환하거나 네트워크 형식을 응용프로그램 형식으로 변환하는 것을 나타낸다. 쉽게 말해, 표현계층은 암호화와 복호화처럼 응용프로그램이나 네트워크를 위해 데이터를 표현 하는 것이다)
 
 >#### 5th layer - Session layer(세션계층)
-* Application layer **provides application** to users and interacts with users directly.
-<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+* Session layer **control and set up sessions** between two devices for example system response waiting time.
+<br>(세션계층에서는 설정 및 조율의 작업을 처리하여 2대의 기기간의 대화에 필요한 세션을 만든다. 예를 들어 시스템의 응답 대기 기간.)
 
->#### 4th layer - Transpor layer(전송계층)
-* Application layer **provides application** to users and interacts with users directly.
-<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+>#### 4th layer - Transport layer(전송계층)
+* Transport layer **controls and set up data transportation** between final system and host with speed and destination and so on.
+<br>(전송계층은 최종 시스템 및 호스트 간의 데이터 전송 조율을 담당하며, 보낼 데이터의 용량과 속도, 목적지 등을 처리한다. ex)TCP.)
 
 >#### 3rd layer - Network layer(네트워크 계층)
-* Application layer **provides application** to users and interacts with users directly.
-<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+* .
+<br>(.)
 
 >#### 2nd layer - Data link layer(데이터 링크계층)
-* Application layer **provides application** to users and interacts with users directly.
-<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+* .
+<br>(.)
 
 >#### 1st layer - Physical layer(물리계층)
-* Application layer **provides application** to users and interacts with users directly.
-<br>(응용프로그램은 사용자에게 보여지며 직접적으로 상호작용하는 사용자에게 가장 가까운 계층이다.)
+* .
+<br>(.)
 
 
 ## 2. Environment variables(환경변수)
