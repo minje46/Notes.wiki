@@ -31,7 +31,7 @@ print_args(p1="1", p2="2", p3="3")
 ***
 
 ## Regular Expression 
-* Regular expression is in theoretical computer science and formal language theory, a sequence of characters that define a search pattern.
-Usually this pattern is then used by string searching algorithms for "find" or "find and replace" operations on strings or for input validation.
-<br>(정규 표현식은 특정한 규칙을 가진 문자열의 집합을 표현하는 데 사용하는 형식 언어이다. 정규 표현식은 많은 텍스ㅡ 편집기와 프로그래밍 언어에서 문자열의 검색과 치환을 위해 지원하고 있다.) 
+* Regular expression is in theoretical computer science and formal language theory, **a sequence of characters** that define a **search pattern.** <br>
+Usually this pattern is then used by **string searching algorithms** for "find" or "find and replace" operations on strings or for input validation.
+<br>(정규 표현식은 특정한 규칙을 가진 문자열의 집합을 표현하는 데 사용하는 형식 언어이다. <br>정규 표현식은 많은 텍스트 편집기와 프로그래밍 언어에서 문자열의 검색과 치환을 위해 지원하고 있다.) 
 
