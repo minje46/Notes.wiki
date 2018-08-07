@@ -37,6 +37,9 @@ Usually this pattern is then used by **string searching algorithms** for "find" 
 
 * Regular expression is often used to mean **the specific, standard textual syntax** for representing patterns for matching text.
 <br>(정규 표현식은 텍스트가 준수해야 하는 "패턴"을 표현하기 위해 특정한 표준의 텍스트 신택스를 의미하기 위해 사용된다.)
+
+* There are meta characters that it is used as **specific way without original meaning** of characters in regular expressions.
+<br>(정규 표현식에서 메타 문자가 사용되며, 메타 문자란 원래 그 문자가 가진 뜻이 아닌 특별한 용도로 사용되는 문자를 말한다.)
 <br><br>
 Ex1)
 ```a.``` 은 ```a```와 일치하는 리터럴 문자이며, ```.```은 모든 문자와 일치시키는 메타 문자로서  ```'a', 'ax', 'a0'```와 일치시킬 수 있다. <br><br> Ex2)
