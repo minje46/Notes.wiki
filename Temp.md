@@ -25,9 +25,11 @@ def print_args(**klist):
 print_args(p1="1", p2="2", p3="3")
 ```
 
-## 2. Try / Except / Raise
-* In Python, the meaning of *(asterisk) is getting **parameter as tuple** data type.
-<br>(Python에서 *는 method에 입력되는 변수 개수를 알 수 없을 때 사용하며, *args 형태로 매개변수를 설정한다. 즉, *의 의미는 tuple형태로 매개변수를 받겠다고 지정한다는 의미이다.) 
+## 2. Try / Except / Finally / Raise
+* **try-except is used for handling with error** in program. <br> At first, program is compiling in try block and if there is any error, it will be changed to except block to deal with error in try block. <br> Additionally, **finally block is working at last** whether try block is working or except block is working.
+<br>(Program에서 error가 발생했을 때, error를 처리하기 위해 try-except문을 사용할 수 있다. 
+<br>try 블럭을 실행하다가 error가 발생하면 except 블럭이 실행되는 구조를 가진다. 
+<br>추가적으로 finally 블럭을 이용할 수 있는데, finally 블럭은 try 블럭이 정상적으로 실행되어도, error가 발생하여 except 블럭이 실행되어도 상관없이 항상 마지막에 실행되는 구조를 가진다.) 
 
 
 <br></br><br></br><br></br>
