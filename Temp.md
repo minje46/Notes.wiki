@@ -26,11 +26,15 @@ print_args(p1="1", p2="2", p3="3")
 ```
 
 ## 2. Try / Except / Finally / Raise
-* **try-except is used for handling with error** in program. <br> At first, program is compiling in try block and if there is any error, it will be changed to except block to deal with error in try block. <br> Additionally, **finally block is working at last** whether try block is working or except block is working.
+* **try-except is used for handling with error** in program. <br> At first, program is compiling in try block and if there is any error, it will be changed to except block to deal with error in try block. 
 <br>(Program에서 error가 발생했을 때, error를 처리하기 위해 try-except문을 사용할 수 있다. 
-<br>try 블럭을 실행하다가 error가 발생하면 except 블럭이 실행되는 구조를 가진다. 
-<br>추가적으로 finally 블럭을 이용할 수 있는데, finally 블럭은 try 블럭이 정상적으로 실행되어도, error가 발생하여 except 블럭이 실행되어도 상관없이 항상 마지막에 실행되는 구조를 가진다.) 
+<br>try 블럭을 실행하다가 error가 발생하면 except 블럭이 실행되는 구조를 가진다.) 
 
+* Additionally, **finally block is working at last** whether try block is working or except block is working.
+<br>(추가적으로 finally 블럭을 이용할 수 있는데, finally 블럭은 try 블럭이 정상적으로 실행되어도, error가 발생하여 except 블럭이 실행되어도 상관없이 항상 마지막에 실행되는 구조를 가진다.)
+
+* When developer uses **raise block**, it is possible to **make his own error** though it is hard to read if it is used too much.
+<br>(raise block을 이용하여 개발자가 정의한 error를 발생시킬 수 있지만, 많이 사용하면 코드를 분석하기 어려워질 수 있다.)
 
 <br></br><br></br><br></br>
 
