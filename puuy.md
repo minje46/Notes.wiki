@@ -22,6 +22,31 @@ for char in "Hello Python":
 * If **class makes iterable itself**, ```__iter__()``` method **must be implemented.** <br>```__iter__()``` method **returns** iterator which is able to be **class itself** or other **new customed thing.** <br>Additionally, ```__next__()```  method also **must be implemented.** That's because **iterable oject uses ```__iter__()``` method** for **getting iterator** that it calls next() method.
 <br>(Class를 iterable로 이용하기 위해서는 해당 class의 iterator를 return하는 ```__iter__()``` 메서드를 작성해야 한다.<br>```__iter__()``` 메서드가 return하는 iterator는 해당 class 객체가 될 수도 있고, 새롭게 작성된 iterator class의 객체가 될 수도 있다. <br>또한, Iterator가 되는 class는 ```__next__()``` 메서드를 구현해야 한다.<br>실제 for 루프에 iterable 객체를 사용하면, 해당 iterable의 ```__iter__()``` 메서드를 호출하여 iterator를 가져와 그 iterator의 next() 메서드를 호출하여 루프가 돌게 되기 때문이다.)
 
+Ex 2)
+```
+class example_collection:
+   def __init__(self):
+       self.size = 5
+       self.data = list(range(self.size))
+   
+   def __iter__(self):
+       self.index = 0
+       return self
+
+   def __next__(self):
+       if self.index >= self.size:
+           raise StopIteration
+
+       n = self.data[self.index]
+       self.index += 1
+       return n
+
+   col = example_collection()
+   for x in col:
+       print(x)
+```
+
+
 ## 2. Generator & Yield
 * In Python, the meaning of *(asterisk) is getting **parameter as tuple** data type.
 <br>(Python에서 *는 method에 입력되는 변수 개수를 알 수 없을 때 사용하며, *args 형태로 매개변수를 설정한다. 즉, *의 의미는 tuple
