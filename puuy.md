@@ -78,6 +78,11 @@ for x in gen():
 > When **iterator is used for collection** such as list and set, **collection has all of data** though **Generator is able to be used** that's becaues **yield can get every each data without having all of data set.** 
 > <br>(List, set 과 같은 collection에 대한 iterator는 해당 collection이 이미 모든 값을 가지고 있는 경우 사용이 가능하지만, <br>Generator는 모든 data를 갖지 않은 상태에서 yield에 의해 하나씩 data를 만들어 가져온다는 차이점이 존재한다)
 
+* **Generator can use simply with using ```yield``` inside**, otherwise Iterator must implement ```__iter__()```, ```__next__()``` inside class.
+<br>(Generator는 class 내부에 ```__iter__()```, ```__next__()```를 구현해야 하는 Iterator와 다르게 함수 내부에 ```yield```라는 키워드만 사용하여 간단하게 이용할 수 있다.)
+
+* When ```yield``` is used, it **yields execution of code to outside** generator class.
+<br>(```yield```를 사용하면 값을 함수 바깥으로 전달하면서 코드 실행을 함수 바깥에 양보한다는 개념이다.)
 
 
 ## 3. Generator expression
