@@ -46,10 +46,39 @@ class example_collection:
        print(x)
 ```
 
-
 ## 2. Generator & Yield
-* In Python, the meaning of *(asterisk) is getting **parameter as tuple** data type.
-<br>(Python에서 *는 method에 입력되는 변수 개수를 알 수 없을 때 사용하며, *args 형태로 매개변수를 설정한다. 즉, *의 의미는 tuple
+* **Generator function has yield** in it for dealing with every each data. <br>If **generator function is called**, it will be **moved to yield conditions** which is **next from previous yield.** <br> Additionally, when you **allocate generator function** to variable, this **variable is generator class object.**
+<br>(Generator 함수는 함수 내부에 yield를 사용하여 data를 하나씩 return하는 함수이다. <br>Generator 함수가 호출되면, 직전에 실행되었던 yield문 다음부터 그 다음 yield 문을 만날 때까지 실행되는 구조이다. <br>Generator 함수를 변수에 할당하게될 경우에는, 변수는 generator class 객체가 된다.)
+
+Ex 1)
+```
+# Generator function
+def gen():
+   yield 1
+   yield 2
+   yield 3
+
+# Generator object
+gen = gen()
+print(type(gen))
+# <class 'generator'>
+
+# Using next() method
+n = next(gen)
+print (n)          # 1
+n = next(gen)
+print (n)          # 2
+n = next(gen)
+print (n)          # 3
+
+# Using for loop
+for x in gen():
+   print (x)
+```
+
+## 3. Generator expression
+* .
+<br>()
 
 <br></br><br></br><br></br>
 
