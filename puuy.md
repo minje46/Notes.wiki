@@ -75,6 +75,10 @@ print (n)          # 3
 for x in gen():
    print (x)
 ```
+> When **iterator is used for collection** such as list and set, **collection has all of data** though **Generator is able to be used** that's becaues **yield can get every each data without having all of data set.** 
+> <br>(List, set 과 같은 collection에 대한 iterator는 해당 collection이 이미 모든 값을 가지고 있는 경우 사용이 가능하지만, <br>Generator는 모든 data를 갖지 않은 상태에서 yield에 의해 하나씩 data를 만들어 가져온다는 차이점이 존재한다)
+
+
 
 ## 3. Generator expression
 * .
