@@ -17,6 +17,10 @@ for char in "Hello Python":
 ```
 * Inner method iter() is used as ```iter(iterable object)``` so it **returns iterator of iterable object.** <br>**Iterator is real executable thing of Iterable object** and iterator **gets element using next method.** <br>If there is no more next element, it raises StopIteration Exception.
 <br>(내장 함수 iter()는 ```iter(iterable object)```처럼 사용되어, Iterable 객체의 iterator를 return한다. <br>Iterable 객체에서 실제 Iteration을 실행하는 것은 iterator로서, iterator는 next 메서드를 통해 다음 element를 가져온다. <br>더 이상 next element가 없으면 StopIteration Exception을 발생시킨다.)
+> In python2, ```iterator object.next()``` <br>In python3, ```iterator object.__next__()```
+
+* If class makes itr
+<br>(Class를 iterable로 이용하기 위해서는 해당 class의 iterator를 return하는 ```__iter__()``` 메서드를 작성해야 한다.<br>```__iter__()``` 메서드가 return하는 iterator는 해당 class 객체가 될 수도 있고, 새롭게 작성된 iterator class의 객체가 될 수도 있다. <br>또한, Iterator가 되는 class는 ```__next__()``` 메서드를 구현해야 한다.<br>실제 for 루프에 iterable 객체를 사용하면, 해당 iterable의 ```__iter__()``` 메서드를 호출하여 iterator를 가져와 그 iterator의 next() 메서드를 호출하여 루프가 돌게 되기 때문이다.)
 
 ## 2. Generator & Yield
 * In Python, the meaning of *(asterisk) is getting **parameter as tuple** data type.
