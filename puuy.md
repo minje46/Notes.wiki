@@ -5,7 +5,7 @@
 * It is possible **to deal with each data** such as **collection** what is list, set, dictionary or **seqence** what is string. <br>**Iterable objet** is called which **is dealed with every each data** in for loop. 
 <br>(List, set, dictionary와 같은 collection 또는 string과 같은 문자 sequence 등은 for을 통해 data를 한개씩 처리할 수 있는데, <br>이렇게 하나 하나 처리할 수 있는 collection, sequence들을 iterabe 객체라고 부른다.)
 
-Ex)
+Ex 1)
 ```
 # List Iterable
 for num in [1,2,3]:
@@ -15,6 +15,8 @@ for num in [1,2,3]:
 for char in "Hello Python":
    pirnt(char)
 ```
+* Inner method iter() is used as ```iter(iterable object)``` so it **returns iterator of iterable object.** <br>**Iterator is real executable thing of Iterable object** and iterator **gets element using next method.** <br>If there is no more next element, it raises StopIteration Exception.
+<br>(내장 함수 iter()는 ```iter(iterable object)```처럼 사용되어, Iterable 객체의 iterator를 return한다. <br>Iterable 객체에서 실제 Iteration을 실행하는 것은 iterator로서, iterator는 next 메서드를 통해 다음 element를 가져온다. <br>더 이상 next element가 없으면 StopIteration Exception을 발생시킨다.)
 
 ## 2. Generator & Yield
 * In Python, the meaning of *(asterisk) is getting **parameter as tuple** data type.
